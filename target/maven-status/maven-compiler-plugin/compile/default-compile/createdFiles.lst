@@ -1,0 +1,6 @@
+agriculture\MainDemo.class
+agriculture\TemperatureSensor.class
+agriculture\IrrigatorActuator.class
+agriculture\SoilHumiditySensor.class
+agriculture\MonitoringDashboard.class
+agriculture\RabbitMQConfig.class
